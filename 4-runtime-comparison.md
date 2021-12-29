@@ -43,7 +43,13 @@
 | 1000nodes - Python|   1 min 30 sec |  20 min   | 393 ms     | 7 ms         | 77 ms    |     
 
 
-![](https://github.com/HarelGiladi/Ex3/blob/main/graphs_png/g1jpeg.jpeg)
 
 
 ![](https://github.com/HarelGiladi/Ex3/blob/main/graphs_png/g.jpeg)
+
+
+
+
+![](https://github.com/HarelGiladi/Ex3/blob/main/graphs_png/g1jpeg.jpeg)
+
+
