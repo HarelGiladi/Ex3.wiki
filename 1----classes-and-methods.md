@@ -1,3 +1,7 @@
+
+
+
+![](https://github.com/HarelGiladi/Ex3/blob/main/graphs_png/Ex3UML.png)
 ## GLocation:
 
 this class represents a  three-D location by:
