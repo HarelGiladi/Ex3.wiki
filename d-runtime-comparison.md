@@ -1,3 +1,27 @@
+### TSP - we gave all the nodes
+### SHP - we gave the first --> last node
+
+**java run with:**
+
+      Device name - LAPTOP_L1RG2DK6
+ 
+      Processor - Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz   2.40 GHz
+
+      Installed RAM - 8.00 GB (7.59 GB usable)
+
+
+**python run with:**
+
+      Device name - DESKTOP-4J0NQ5F
+ 
+      Processor - Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz   2.30 GHz
+
+      Installed RAM - 16.0 GB (15.6 GB usable)
+
+
+
+
+
 |               | Center        | Tsp            |shortestPath|
 | ------------- | ------------- | ---------------|----------- |
 | A0 - Java  |118 ms|155 ms|185ms|
