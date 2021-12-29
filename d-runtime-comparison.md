@@ -25,7 +25,7 @@
 |               | Center        | Tsp            |shortestPath|
 | ------------- | ------------- | ---------------|----------- |
 | A0 - Java     |118 ms         |155 ms          |185ms       |
-| A0 - Python  |1 ms|                |1 ms| 1 ms
+| A0 - Python  |1 ms          |  1 ms          | 1 ms
 | A1 - Java  |132 ms|145 ms|111 ms|
 | A1 - Python  |   4 ms            | 19 ms        | 1 ms           |
 | A2 - Java  |128 ms|187 ms|169 ms|
