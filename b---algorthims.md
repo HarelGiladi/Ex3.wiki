@@ -2,7 +2,8 @@
 
       Computes the shortest path between src to dest - is an ordered list of nodes
       This function uses  Dijkstra Algorithm.
-      The algorithm initializes each vertex from whom it came and then we extract while running back all the ancestors of the vertices
+      The algorithm initializes each vertex from whom it came and then we extract while running back
+      all the ancestors of the vertices
       then return the list in the correct order
      
      * @param src  - start node
