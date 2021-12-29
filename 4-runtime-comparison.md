@@ -41,3 +41,9 @@
 | A5 - Python   |       16 ms   |  413 ms        |  16 ms     | 2 ms         | 1 ms     | 
 |1000nodes - Java |1 sec 310 ms |4 min 29 sec    |600 ms      | 67 ms        | 217 ms   |
 | 1000nodes - Python|   1 min 30 sec |  20 min   | 393 ms     | 7 ms         | 77 ms    |     
+
+
+
+
+
+![](file:///C:/Users/eilon/OneDrive/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA/g.jpeg)
