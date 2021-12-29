@@ -46,4 +46,4 @@
 
 
 
-![](file:///C:/Users/eilon/OneDrive/%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA/g.jpeg)
+![](https://github.com/HarelGiladi/Ex3/blob/main/graphs_png/g.jpeg)
