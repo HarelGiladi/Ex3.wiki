@@ -2,7 +2,7 @@
 
  *TSP - we gave all the nodes*
 
- *SHP - we gave the first --> last node*
+ *ShortestPath - we gave the first --> last node*
 
 **java run with:**
 
