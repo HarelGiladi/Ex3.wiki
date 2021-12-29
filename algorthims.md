@@ -1,3 +1,0 @@
-## shortest path:
-
-    
