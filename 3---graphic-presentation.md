@@ -9,8 +9,6 @@
 
 
 
-![](https://github.com/HarelGiladi/Ex3/blob/main/graphs_png/3.png)
-
 
 ![](https://github.com/HarelGiladi/Ex3/blob/main/graphs_png/4.png)
 
